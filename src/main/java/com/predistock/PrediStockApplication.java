@@ -31,6 +31,8 @@ public class PrediStockApplication {
             System.out.println("   Owner:     owner  / admin123 (Tubagus Zaini)   ");
             System.out.println("   Cashier 1: kasir1 / kasir123 (Ruqayyah)        ");
             System.out.println("   Cashier 2: kasir2 / kasir123 (Ida)             ");
+            System.out.println("   Cashier 3: kasir3 / kasir123 (Venanda)         ");
+            System.out.println("   Cashier 4: kasir4 / kasir123 (Windi)           ");
             System.out.println("==================================================");
         };
     }
